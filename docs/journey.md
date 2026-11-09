@@ -13,6 +13,9 @@ detects tags, checks the step's expectations, and records what changed since the
 previous step. The output is a step-by-step **JourneyReport**, with a screenshot
 captured on any failure.
 
+For dashboard usage and guidance on choosing selectors, see
+[`docs/journey-runner-guide.md`](journey-runner-guide.md).
+
 The package is library-first: it depends only on the standard library plus the
 existing `internal/scanner` tag detector and `internal/domain`. The real browser
 driver talks to the same Playwright worker as the scanner
