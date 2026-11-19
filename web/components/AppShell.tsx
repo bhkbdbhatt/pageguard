@@ -15,6 +15,7 @@ import {
 import SpotlightTour, { hasSeenTour, rememberTour, TOUR_STEPS } from "./Tour";
 import { Icon, type IconName } from "./icons";
 import { Modal } from "./ui";
+import ChatbotWidget from "./ChatbotWidget";
 
 type AuditPrefill = { url?: string } | undefined;
 
@@ -314,6 +315,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
           <button onClick={() => setError(null)} className="ml-3 font-bold text-rose-300">Dismiss</button>
         </div>
       )}
+      <ChatbotWidget />
     </AppContext.Provider>
   );
 }

@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "standalone",
   reactStrictMode: true,
-  allowedDevOrigins: ['http://localhost:3000', 'http://localhost:3001', 'https://pageguardone.netlify.app'],
 };
 
 export default nextConfig;

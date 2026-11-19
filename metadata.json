@@ -1,0 +1,7 @@
+{
+  "name": "Pageguard OpenTagValidator",
+  "description": "Tag governance, beacon validation, consent enforcement, and AI journey assistant",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

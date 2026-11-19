@@ -1,0 +1,17 @@
+{
+  "name": "pageguard",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "start": "npm --prefix web run start",
+    "lint": "npm --prefix web run lint"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1"
+  }
+}
