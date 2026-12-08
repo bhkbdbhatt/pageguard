@@ -6,8 +6,6 @@ finds against a plugin-based rule engine — so you can prove that every page
 loads the tags it should, stores only the cookies it should, and respects the
 privacy promises you make.
 
-> Formerly scoped as "OpenObserve". Renamed to avoid collision with the
-> existing OpenObserve observability project.
 
 > **Project status: pre-1.0.** The audit engine, findings workflow, alerts, and
 > dashboard work today. Hosted signup, billing, per-user login, and an SLA do
